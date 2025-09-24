@@ -30,3 +30,4 @@ This project allows users to add, view, search, update, and delete student recor
 ## Resume Highlight
 - Built a CRUD application in Java demonstrating OOP, Collections, and file handling.
 - Practical project for entry-level Java developer roles.
+# Student_Management_System
